@@ -1,3 +1,5 @@
+
+
 ### Render All Documents (HTML & PDF, using parallel rendering)
 ```bash
 make all
@@ -28,3 +30,4 @@ Rendering settings are in `_quarto.yml`:
 - **Error Handling**: **Enabled** (`error: true`) - Error messages are displayed in the output
 - **Warnings**: **Enabled** (`warning: true`) - Warning messages are displayed in the output
 - **TOC**: Included with numbered sections
+- **Output Directory**: **`html_pdf`** (`output-dir: html_pdf`)
